@@ -1,7 +1,7 @@
 # CSC173 Deep Computer Vision Project Proposal
 
-**Student:** \[Your Name\], \[ID\]\
-**Date:** \[Submission Date\]
+**Student:** Leonard John T. Corpuz, 2023-3411
+**Date:** December 04, 2026
 
 ## 1. Project Title
 
