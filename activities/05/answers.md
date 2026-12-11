@@ -176,3 +176,11 @@ Partner 2:
   - Transition model and reward model
 - Quiz question for Partner 1 (answer at the bottom of this file): On slide 27, which algorithms are classified as Actor-Critic?
   - PPO, DDPG, and SAC
+- Quiz question for Partner 2 (answer at the bottom of this file): Explain the Markov Property that MDP assumes.
+    - The Markov property says the next state depends only on the current state and action, not on the entire history of past states and actions. For example, chess is Markov because the current position of the pieces is all you need to choose your next move.
+- Quiz question for Partner 2 (answer at the bottom of this file): What would $V(s_1)$ be if $Q(s_1,a)$ values are:
+  - $Q(s_1, \text{Right}) = \mathbf{11.2}$
+  - $Q(s_1, \text{Up}) = \mathbf{13.5}$
+  - $Q(s_1, \text{Left}) = \mathbf{-0.5}$
+  - $Q(s_1, \text{Down}) = \mathbf{-3.59}$
+      - V(s₁) = 13.5. The value of a state is the Q-value of its best action, and Up has the highest Q (13.5).
