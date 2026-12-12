@@ -59,7 +59,7 @@
 | Small annotated dataset size (78/149 masks) | ⏳ Ongoing | 71 raw images remain unannotated; can expand annotations if additional damaged samples are needed |
 
 ## 4. Next Steps (Before Final Submission)
-- [ ] Replace the repository URL placeholder with the live GitHub repository link
+- [x] Replace the repository URL placeholder with the live GitHub repository link
 - [ ] Save and export training curves and qualitative prediction overlays for documentation
 - [ ] Decide whether to annotate more of the remaining 71 cards (focusing on `low`/`mid` damaged cards) or finalize with the 78-card results
 - [ ] Record 5-minute demo video
