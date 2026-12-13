@@ -60,7 +60,7 @@
 
 ## 4. Next Steps (Before Final Submission)
 - [x] Replace the repository URL placeholder with the live GitHub repository link
-- [ ] Save and export training curves and qualitative prediction overlays for documentation
-- [ ] Decide whether to annotate more of the remaining 71 cards (focusing on `low`/`mid` damaged cards) or finalize with the 78-card results
-- [ ] Record 5-minute demo video
-- [ ] Write complete `README.md` with U-Net++ vs. DeepLabV3+ comparison and methodology
+- [x] Save and export training curves and qualitative prediction overlays for documentation
+- [x] Decide whether to annotate more of the remaining 71 cards (focusing on `low`/`mid` damaged cards) or finalize with the 78-card results
+- [x] Record a demo video
+- [x] Write complete `README.md` with U-Net++ vs. DeepLabV3+ comparison and methodology
