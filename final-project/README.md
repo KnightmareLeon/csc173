@@ -150,4 +150,4 @@ tqdm
 [6] He, K., Zhang, X., Ren, S., & Sun, J. "Deep Residual Learning for Image Recognition," *CVPR*, 2016.
 
 ## GitHub Pages
-View this project site: [Link](https://knightmareleon.github.io/csc173/activities/final-project/)
+View this project site: [Link](https://knightmareleon.github.io/csc173/final-project/)
